@@ -13,7 +13,7 @@ async function getTodoById(req, res, next) {
 async function saveTodo(req, res, next) {
   let payload = req.body;
   let todo = await todoService.saveTodo(payload);
-  res.json(todo);
+  res.status(201).json(todo);
 }
 async function updateTodo(req, res, next) {
   const id = req.params.id;
